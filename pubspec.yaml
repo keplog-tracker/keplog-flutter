@@ -1,0 +1,23 @@
+name: keplog_flutter
+description: Official Keplog SDK for Flutter - Error tracking and monitoring for Flutter applications
+version: 1.0.0
+homepage: https://keplog.io
+repository: https://github.com/keplog/keplog
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  mockito: ^5.4.4
+  build_runner: ^2.4.7
+
+flutter:
